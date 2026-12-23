@@ -1,0 +1,49 @@
+# Python 字节码与缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# PyInstaller 与安装包构建产物（体积大，不上传源码仓库，可放 GitHub Releases）
+build/
+dist/
+dist_installer/
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.deb
+
+# 运行时生成的最新采集与辨识结果（保留自带默认参数与计划文件）
+*_latest*.csv
+*_latest*.npz
+*_latest*.png
+*_joint_angles_20*.csv
+*_static_robust_wls_20*.npz
+*_static_robust_wls_20*.png
+*_static_user_applied.*
+*.tmp
+
+# 日志与临时文件
+*.log
+*.bak
+
+# IDE 与编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
+desktop.ini
